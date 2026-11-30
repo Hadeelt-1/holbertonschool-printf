@@ -17,6 +17,8 @@ int handle_specifier(char spec, va_list *args)
 		return (_putchar('%'));
 	if (spec == 'd' || spec == 'i')
 		return (print_int(args));
+	if (spec == 'b')
+		return (print_binary(args));
 	_putchar('%');
 	_putchar(spec);
 	return (2);
