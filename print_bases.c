@@ -30,3 +30,42 @@ int print_binary(va_list *args)
 
 	return (print_base(n, 2, "01"));
 }
+
+/**
+ * print_octal - prints an unsigned int in octal
+ * @args: pointer to the list of arguments
+ *
+ * Return: number of characters printed
+ */
+int print_octal(va_list *args)
+{
+	unsigned int n = va_arg(*args, unsigned int);
+
+	return (print_base(n, 8, "01234567"));
+}
+
+/**
+ * print_hex - prints an unsigned int in lowercase hexadecimal
+ * @args: pointer to the list of arguments
+ *
+ * Return: number of characters printed
+ */
+int print_hex(va_list *args)
+{
+	unsigned int n = va_arg(*args, unsigned int);
+
+	return (print_base(n, 16, "0123456789abcdef"));
+}
+
+/**
+ * print_hex_upper - prints an unsigned int in uppercase hexadecimal
+ * @args: pointer to the list of arguments
+ *
+ * Return: number of characters printed
+ */
+int print_hex_upper(va_list *args)
+{
+	unsigned int n = va_arg(*args, unsigned int);
+
+	return (print_base(n, 16, "0123456789ABCDEF"));
+}

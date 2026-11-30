@@ -37,3 +37,16 @@ int print_int(va_list *args)
 		num = n;
 	return (count + print_unsigned_number(num));
 }
+
+/**
+ * print_unsigned - prints an unsigned int in decimal
+ * @args: pointer to the list of arguments
+ *
+ * Return: number of characters printed
+ */
+int print_unsigned(va_list *args)
+{
+	unsigned int n = va_arg(*args, unsigned int);
+
+	return (print_unsigned_number(n));
+}
